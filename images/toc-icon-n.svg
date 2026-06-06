@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="12" viewBox="0 0 15 12">
+  <g id="Group_2658" data-name="Group 2658" transform="translate(-117 -323.067)">
+    <line id="Line_16" data-name="Line 16" x2="13" transform="translate(118 324.067)" fill="none" stroke="#fafafa" stroke-linecap="round" stroke-width="2"/>
+    <line id="Line_17" data-name="Line 17" x2="13" transform="translate(118 334.067)" fill="none" stroke="#fafafa" stroke-linecap="round" stroke-width="2"/>
+    <line id="Line_18" data-name="Line 18" x2="5" transform="translate(118 329.067)" fill="none" stroke="#fafafa" stroke-linecap="round" stroke-width="2"/>
+    <path id="caret-circle-down" d="M6.1,10.632l1.96,1.986a.347.347,0,0,0,.5,0l1.96-1.986a.356.356,0,0,0-.248-.607H6.352a.356.356,0,0,0-.248.607Z" transform="translate(120.976 318.16)" fill="#fff"/>
+  </g>
+</svg>

@@ -1,0 +1,567 @@
+
+.city-filter > span {
+    padding: 10px !important;
+}
+.city-filter .close-chips {
+    padding-left: 10px !important;
+}
+.card-body .card-head a h3{
+	font-size:18px;
+	 color: #191741;
+	font-weight: 500;
+}
+
+.college-lisiting{padding: 30px 0 }
+.lisiting-card-head{margin-bottom: 20px;}
+.lisiting-card-head a{color: var(--heading);font-size: 20px;margin-bottom: 5px;display: block;}
+
+.search_list a{color:#2d005b}
+.search_list a:hover{color:blue;text-decoration: underline;}
+
+
+.college-lisiting .pagination-block {
+        justify-content: flex-start;
+}
+
+
+.moreless-button-detail{
+    width: 15px;
+    height: 15px;
+    background-color: var(--anchor);
+    color: var(--white);
+    cursor: pointer;
+    display: none;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5px;
+    font-weight: 500;
+}
+.moreless-button-detail {
+    display: inline-flex;
+}
+.moretext-detail {
+    display: none;
+}    
+.sub-head-detail {
+    font-size: 20px;
+    color: var(--heading);
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+/* filter  */
+.filter-wrap-outer {
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+.filter-wrap-outer .filter-head {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--heading);
+}
+.filter-wrap-inner {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.filter-wrap-inner .filter-left {
+    width: 310px;
+}
+.filter-wrap-inner .filter-cards {
+    width: calc(100% - 330px);
+}
+.college-card {
+    border: 1px solid var(--borderTemplate);
+    background-color: var(--white);
+    padding: 27px 30px;
+    display: flex;
+    justify-content: space-between; 
+    margin-bottom: 10px;
+}
+.college-card:last-child {
+    margin-bottom: 0;
+}
+.applied-filter-wrap {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+.applied-text {
+    color: var(--heading);
+    width: 95px;
+}
+.clear-all a {
+    font-weight: 500;
+}
+.filter-chips {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    width: calc(100% - 210px);
+}
+.filter-chips > span {
+    display: inline-flex;
+    position: relative;
+    border: 1px solid var(--chipsBorder);
+    background-color: var(--white);
+    border-radius: 4px;
+    padding: 10px 30px 10px 10px;
+    transition: all 0.3s ease;
+}
+.filter-chips > span > span {
+    line-height: 0;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 300;
+    position: absolute;
+    right: 0;
+    top: 45%;
+    transform: translateY(-45%);
+    right: 10px;    
+}
+.filter-chips > span:hover {
+    color: var(--anchor);
+    border-color: var(--anchor);
+    font-weight: 500;
+}
+.clear-all {
+    margin-left: 10px;
+    width: 90px;
+}
+.clear-all a:hover {
+    text-decoration: underline;
+}
+/* college card */
+.card-logo {
+    width: 58px;
+    height: 58px;
+    border: 1px solid var(--border);
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+}
+.card-logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+.card-body {
+    width: calc(100% - 270px);
+    display: flex;
+    flex-wrap: wrap;
+}
+.card-body .card-head {
+    font-size: 18px;
+    font-weight: 500;    
+    width: 100%;
+}
+.card-body .card-head a {
+    color: var(--heading);
+}
+.card-body .card-detail {
+    display: inline-flex;
+    gap: 18px;
+    margin-top: 10px;
+    width: 100%;
+    position: relative;
+    align-items: center;
+}
+.card-body .card-detail .card-detail-text {
+    font-size: 13px;
+}
+.card-body .card-detail .card-detail-text > span:first-child {
+    color: #717171;
+}
+.card-body .card-detail .card-detail-text > span:last-child {
+    color: var(--heading);
+    font-weight: 500;
+}
+.card-body .fee-structure {
+    text-decoration: underline;
+    font-size: 13px;
+    align-self: flex-end;
+    margin-top: 40px;
+}
+.card-buttons {
+    display: flex;
+    flex-direction: column;
+    width: 143px;
+}
+/* filter left */
+.filters-heading-left {
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--heading);
+}
+.filters-heading-left > span {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 30px;
+    font-weight: 300;
+    line-height: 30px;
+    top: 10px;
+    right: 15px;
+    cursor: pointer;
+    display: none;
+}
+.filter-accord-block {
+    border-radius: 4px;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+	height: 285px;
+}
+.filter-accord-block:last-child {
+    margin-bottom: 0;
+}
+.filter-accord-heading {
+    position: relative;
+    font-weight: 500;
+    color: var(--heading);
+    line-height: normal;
+    padding: 10px 0;
+    cursor: pointer;
+}
+.filter-accord-heading:after {
+    content: '';
+    position: absolute;
+    right: 0;
+    border: solid black;
+    border-width: 0 1px 1px 0;
+    display: inline-block;
+    padding: 3px;    
+    transform: rotate(-135deg);
+    -webkit-transform: rotate(-135deg);
+    top: 18px;
+    transition: all 0.3s ease;
+}
+.filter-accord-heading.off:after {    
+    top: 13px;
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    transition: all 0.3s ease;
+}
+.filter-accord-content .search-input {
+    width: 100%;
+    background-color: var(--searchBg);
+    border: 0;
+    padding: 12px 12px 12px 45px;
+    margin-top: 10px;
+    background-image: url(../images/search-black.svg);
+    background-repeat: no-repeat;
+    background-position: center left 17px;
+    border: 1px solid var(--borderTemplate);
+    border-radius: 4px;
+
+}
+.filter-accord-content .search-input:focus {
+    outline: none;
+}
+.checkbox-block {
+    margin-top: 20px;
+    max-height: 145px;
+    overflow: auto;
+    overflow-x: hidden;
+}
+.checkbox-block::-webkit-scrollbar {
+    width: 4px;
+}
+.checkbox-block::-webkit-scrollbar-track {
+    background-color: var(--border);
+    border-radius: 20px;
+}
+.checkbox-block::-webkit-scrollbar-thumb {
+    background-color: var(--greyFooterLink);
+    border-radius: 20px;
+}
+/* for checkbox */
+.checkbox {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    color: var(--heading);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+.checkbox:last-child {
+    margin-bottom: 10px;
+}
+.checkbox input {
+    position: absolute;
+    width: 0;
+    left: 50px;
+    height: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+.checkbox .checkmark {
+    position: relative;
+    display: block;
+    top: 0;
+    left: 5px;
+    width: 10px;
+    height: 10px;
+    background: white;
+    border-radius: 0px;
+    outline: 1px solid var(--anchor);
+    transition: all 0.2s ease;
+}
+.checkbox input:checked ~.checkmark {
+    background: var(--anchor);
+    outline: 1px solid var(--anchor);
+}
+.checkbox .checkmark:after {
+    position: absolute;
+    display: block;
+    content: "";
+    left: 50%;
+    top: 40%;
+    width: 3px;
+    height: 6px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: translate(-50%, -50%) rotate(45deg);
+    -webkit-transform: translate(-50%, -50%) rotate(45deg);
+    -moz-transform: translate(-50%, -50%) rotate(45deg);
+    -ms-transform: translate(-50%, -50%) rotate(45deg);
+    opacity: 0;
+    transition: all 0.2s ease;
+}
+.checkbox input:checked~.checkmark::after {
+    opacity: 1;
+    transition: all 0.2s ease;
+}
+/* bottom links */
+.bottom-college-links {
+    margin-bottom: 20px;
+}
+.bottom-college-links h3 {
+    font-size: 18px;
+}
+.bottom-college-links .bottom-links-outer {
+    margin-top: 30px;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    column-gap: 10px;
+    row-gap: 15px;
+}
+.bottom-college-links .bottom-links-outer > a {
+    border: 1px solid var(--borderBlue);
+    padding: 12px 19px;
+    border-radius: 22px;
+    color: var(--heading);
+    position: relative;
+    font-size: 13px;
+}
+.bottom-college-links .bottom-links-outer > a:hover {
+    background-color: var(--darkBlue);
+    color: var(--white);
+}
+/* filter button */
+.filter-btn {
+    display: none;
+}
+.filter-btn > button {
+    border: 0;
+    background-color: var(--anchor);
+    color: var(--white);
+    width: 86px;
+    height: 37px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.filter-btn > button > img {
+    width: 12px;
+    height: auto;
+    margin-right: 5px;
+    position: relative;
+    margin-top: -2px;
+}
+.filter-btn > button > span {
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    background-color: var(--white);
+    color: var(--anchor);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5px;
+    line-height: 12px;
+}
+.filter-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 6;
+    display: none;
+}
+.apply-filter {
+    background-color: var(--anchor);
+    width: 100%;
+    padding: 12px;
+    color: var(--white);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: none;
+}
+/* media start here */
+@media only screen and (max-width:1200px) {
+    
+}
+@media only screen and (max-width:1023px) {  
+    .listing-top {
+        padding: 25px 20px;
+    }  
+    .filter-wrap-outer {
+        margin-top: 25px;
+    } 
+    .filter-wrap-inner {
+        margin-top: 15px;
+    }
+    .filter-wrap-inner .filter-left {
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 6;
+        background: white;
+        width: 400px;
+        transition: all 0.5s ease;
+        left: -100%;
+        height: 100%;
+    }
+    .filter-wrap-inner .filter-left.show-filter {
+        left: 0;
+    }
+    .filters-heading-left > span {
+        display: block;
+    }
+    #block-left-inner {
+        height: calc(100vh - 120px);
+        overflow: auto;
+        padding: 15px 10px;
+        margin-right: 5px;
+    }
+    #block-left-inner::-webkit-scrollbar {
+        width: 4px;
+    }
+    #block-left-inner::-webkit-scrollbar-track {
+        background-color: transparent;
+        border-radius: 20px;
+    }
+    #block-left-inner::-webkit-scrollbar-thumb {
+        background-color: var(--anchor);
+        border-radius: 20px;
+    }
+    .filter-wrap-inner .filter-cards {
+        width: 100%;
+    }
+    .applied-filter-wrap {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .filter-btn {
+        display: block;
+        order: 3;
+        position: relative;
+        margin-top: -10px;
+    }
+    .applied-text {
+        order: 1;
+        width: 46%;
+    }
+    .filter-chips {
+        order: 4;
+        width: calc(100% - 100px);
+        flex-wrap: nowrap;
+        overflow: auto;
+        padding-bottom: 5px;
+    }
+    .filter-chips > span {
+        padding: 8px 30px 8px 10px;
+    }
+    .filter-chips::-webkit-scrollbar {
+        height: 3px;
+    }
+    .filter-chips::-webkit-scrollbar-track {
+        background-color: transparent;
+        border-radius: 20px;
+    }
+    .filter-chips::-webkit-scrollbar-thumb {
+        background-color: var(--anchor);
+        border-radius: 20px;
+    }
+    .clear-all {
+        order: 2;
+        width: 46%;
+        margin: 0;
+        text-align: right;
+    }
+    .filters-heading-left {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+    }
+    .apply-filter {
+        display: block;
+        position: absolute;
+        bottom: 0;
+    }
+    .filter-accord-block {
+        border-left: 0;
+        border-right: 0;
+    }
+}
+@media only screen and (max-width:650px) { 
+.lisiting-card-head{padding: 0 15px}
+
+   
+    .college-card {
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+    .card-logo {
+        order: 2;
+    }
+    .card-body {
+        order: 1;
+        width: calc(100% - 70px);
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .card-body .card-detail {
+        flex-wrap: wrap;
+        margin-top: 23px;
+    }
+    .card-body .fee-structure {
+        margin-top: 15px;
+    }
+    .card-buttons {
+        order: 3;
+        width: 100%;
+        margin-top: 25px;
+    }
+    .filter-wrap-inner .filter-left {
+        width: 100%;
+    }
+}

@@ -1,0 +1,38 @@
+
+header.header-template {
+    position: sticky;
+    background-color: var(--darkBlue);
+}
+
+header .header-inner nav ul li a.active{
+    color: var(--yellow);
+}
+
+header .header-inner nav ul li a.active:after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    width: 0;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    height: 1px;
+    background-color: var(--yellow);
+    transition: all 0.3s;
+}
+
+header .header-inner nav ul li a.active:after {
+    width: 100%;
+}
+
+
+
+@media screen and (max-width: 992px) {
+	 header .header-inner nav ul li a.active:after {
+		height: 0px;
+	}
+}
+
+
+
+

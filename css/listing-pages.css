@@ -1,0 +1,315 @@
+.listing-bottom {
+    margin: 65px auto 50px;
+}
+.listing-bottom > ul {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    margin-top: 35px;
+    gap: 21px;
+}
+
+.listing-bottom > ul > li {
+    width: 32%;
+}
+.listing-bottom > ul > li:nth-child(2n + 1) {
+    background-color: var(--listingBg);
+}
+.listing-bottom > ul > li > a {
+    display: inline-flex;    
+    padding: 11px 10px;
+    color: var(--grey);
+    width: 100%;
+}
+.listing-bottom > ul > li > a > span {
+    margin-right: 11px;
+}
+.listing-bottom > ul > li > a > span:last-child {
+    margin: 0;
+}
+.listing-bottom > ul > li > a > span > img{
+    position: relative;
+    top: 2px;
+}
+.listing-bottom.listing-with-logo > ul > li > a {
+    align-items: center;
+}
+.listing-bottom.listing-with-logo > ul > li > a > span:first-child {
+    width: 25px;
+    height: 25px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    display: inline-block;
+    padding-top: 1px;
+    text-align: center;
+    border-radius: 4px;
+}
+.listing-bottom.listing-with-logo > ul > li > a > span img{
+    width: 17px;
+    height: auto;
+    object-fit: cover;
+}
+/* pagination */
+.pagination-block {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 35px;
+}
+.pagination-block > span {
+    width: 22px;
+    height: 22px;
+    position: relative;
+    cursor: pointer;
+    padding-top: 2px;
+}
+.pagination-block > span:first-child {
+    margin-right: 20px;
+}
+.pagination-block > span:last-child {
+    margin-left: 20px;
+}
+.pagination-block > span:last-child:before {
+    content: '';
+    border: solid var(--darkGrey);
+    border-width: 0 1px 1px 0;
+    display: inline-block;
+    padding: 2.5px;
+    transform: rotate(-45deg);
+    -webkit-transform: rotate(-45deg);
+    position: relative;
+    top: -2px;
+    margin: 0 8px;
+}
+.pagination-block > span:first-child:before {
+    content: '';
+    border: solid var(--darkGrey);
+    border-width: 0 1px 1px 0;
+    display: inline-block;
+    padding: 2.5px;
+    transform: rotate(135deg);
+    -webkit-transform: rotate(135deg);
+    position: relative;
+    top: -2px;
+    margin: 0 8px;
+}
+.pagination-block > ul {
+    display: flex;
+    gap: 8px;
+}
+.pagination-block > ul > li > a {
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+}
+.pagination-block > ul > li > a:hover {
+    background-color: var(--anchor);
+    color: var(--white);
+}
+.pagination-block > ul > li > a.active {
+    background-color: var(--anchor);
+    color: var(--white);
+}
+.pagination-block > ul > li.active > span {
+    background-color: var(--anchor);
+    color: var(--white);
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+}
+.moreless-button{
+    width: 15px;
+    height: 15px;
+    background-color: var(--anchor);
+    color: var(--white);
+    cursor: pointer;
+    display: none;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5px;
+    font-weight: 500;
+}
+/* media start here */
+@media only screen and (max-width:1200px) {
+    .listing-bottom {
+        padding: 0 15px;
+    }
+     
+}
+@media only screen and (max-width:992px) { 
+    .moreless-button {
+        display: inline-flex;
+    }
+    .moretext {
+        display: none;
+    }    
+    .listing-bottom {
+        padding: 0;
+    }
+    .listing-bottom > ul > li {
+        width: 100%;
+    }
+}
+@media only screen and (max-width:767px) { 
+    .listing-bottom {
+        margin: 30px auto;
+    }
+    .listing-bottom > ul {
+        margin-top: 24px;
+        gap: 0;
+    }
+    .pagination-block {
+        margin-top: 30px;
+        justify-content: center;
+    }
+}
+
+
+
+/* for alphabetical listing filter dated: 19 Dec, 2023 */
+.filter-top-wrap {    
+    margin-top: 29px;    
+    position: sticky;
+    top: 90px;
+    background: var(--bodyBg);
+    z-index: 1;
+    padding-top: 15px;
+}
+.filter-top-inner {
+    display: flex;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--borderTemplate);
+}
+.filter-top-wrap .filter-by {
+    margin-right: 15px;
+}
+.alphabets-blocks {
+    width: calc(100% - 134px);
+}
+.alphabets-blocks ul {
+    display: flex;
+    gap: 28px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.alphabets-blocks ul li a {
+    color: var(--darkBlue);
+    text-decoration: underline;
+}
+.alphabets-blocks ul li a.active {
+    color: #ffc53a;
+}
+.search-listing {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+}
+.search-listing .alphabet-block {
+    font-size: 26px;
+    font-weight: 500;
+    color: var(--heading);
+}
+.search-listing .search-block {
+    max-width: 260px;    
+    width: 100%;
+    position: relative;
+}
+.search-listing .search-block .input-field-style {
+    border-radius: 4px;
+    padding: 12.5px 16px;
+}
+.search-listing .search-block .search-filter {
+    padding: 0;
+    position: absolute;
+    border: 0;
+    cursor: pointer;
+    width: 14px;
+    height: 14px;
+    right: 13px;
+    top: 13px;
+}
+.search-listing .search-block .search-filter img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* for alphabetical listing filter */
+
+
+@media only screen and (max-width:1200px) {
+    
+    /* for alphabetical listing filter */
+    .filter-top-inner {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .alphabets-blocks ul {
+        gap: 3.14%;
+    }  
+    /* for alphabetical listing filter */  
+}
+
+
+
+@media only screen and (max-width:992px) { 
+   
+    /* for alphabetical listing filter */
+    .alphabets-blocks {
+        width: 100%;
+        overflow: auto;
+        overflow-y: hidden;
+    }
+    .alphabets-blocks::-webkit-scrollbar {
+        display:none;
+    }      
+    .alphabets-blocks::-webkit-scrollbar-track {
+        display:none;
+    }
+    .alphabets-blocks::-webkit-scrollbar-thumb {
+        display:none;
+    }
+    .alphabets-blocks ul {
+        gap: 28px;
+    }
+    /* for alphabetical listing filter */
+}
+
+
+@media only screen and (max-width:767px) { 
+    
+    /* for alphabetical listing filter */
+    .filter-top-wrap {
+        top: 50px;
+    }
+    .alphabets-blocks ul {
+        font-size: 15px;
+    }
+    .search-listing {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-top: 15px;
+    }
+    .search-listing .alphabet-block {
+        font-size: 20px;
+        order: 2;
+        width: 100%;
+    }
+    .search-listing .search-block {
+        order: 1;
+        max-width: 100%;
+    }
+    /* for alphabetical listing filter */
+}
+
+
+

@@ -1,0 +1,670 @@
+/* explore mba courses */
+.explore-mba-courses {
+    margin-top: 20px;
+}
+.explore-mba-courses > ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 50px;
+    row-gap: 30px;
+}
+.explore-mba-courses > ul > li {
+    width: calc(33% - 31px);
+    border-bottom: 1px solid var(--borderTemplate);
+}
+.explore-mba-courses > ul > li:nth-last-child(1),
+.explore-mba-courses > ul > li:nth-last-child(2),
+.explore-mba-courses > ul > li:nth-last-child(3) {
+    border-bottom: 0;
+}
+.explore-mba-courses > ul > li > a {
+    color: var(--grey);
+    position: relative;
+    padding-left: 25px;
+    display: block;
+    padding-bottom: 15px;
+    height: 100%;
+}
+.explore-mba-courses > ul > li > a:before {
+    content: '';
+    position: absolute;
+    background-image: url(../images/arrow-black.svg);    
+    background-repeat: no-repeat;
+    background-size: 13px;
+    left: 0;
+    top: 2px;
+    width: 13px;
+    height: 13px;    
+    transition: all 0.3s ease;
+}
+.explore-mba-courses > ul > li > a:hover {
+    color: var(--anchor);
+}
+.explore-mba-courses > ul > li > a:hover:before {
+    background-image: url(../images/pink-arrow.svg);    
+    transition: all 0.3s ease;
+}
+/* end explore mba courses */
+
+.divider{
+    margin-bottom: 24px;
+    line-height: 22px;
+    text-align: justify;
+}
+
+.divider table tr:first-child th {
+    background-color: var(--bodyBg);
+}
+.divider table th {
+    border-left: 1px solid var(--borderTemplate);
+    padding: 10px 15px;
+    border-top: 1px solid var(--borderTemplate);
+}
+
+
+
+
+.college-detail-banner {
+    background-color: var(--darkBlue);
+    color: var(--white);
+    padding: 50px 0 40px;
+}
+.college-detail-banner .college-name-block {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+.college-detail-banner h1 {
+    color: var(--white);
+    width: calc(100% - 85px);
+}
+.college-detail-banner .college-logo-detail {
+    width: 60px;
+    height: 60px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--white);
+    border-radius: 4px;
+}
+.clg-banner-detail-block {
+    width: calc(100% - 85px);
+    margin-left: 85px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 12px;
+    font-weight: 300;
+    margin-top: 10px;
+}
+.clg-banner-detail-block .star-loaction,
+.clg-banner-detail-block .center-content-block {
+    display: inline-flex;
+    gap: 25px;
+}
+.clg-banner-detail-block  .right-cta-block {
+    margin-left: auto;
+    display: inline-flex;
+    gap: 15px;
+}
+.right-cta-block .secondary-button-yellow,
+.right-cta-block .primary-button-yellow {
+    padding: 15px 30px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.clg-banner-detail-block .center-content-block .estd-block,
+.clg-banner-detail-block .center-content-block .ranking-block,
+.clg-banner-detail-block .center-content-block .accre-block,
+.clg-banner-detail-block .star-loaction .star-block,
+.clg-banner-detail-block .star-loaction .location-block {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+.clg-banner-detail-block .star-loaction .star-block {
+    gap: 5px;
+}
+.clg-banner-detail-block .center-content-block .estd-block > span:last-child,
+.clg-banner-detail-block .center-content-block .ranking-block > span:last-child,
+.clg-banner-detail-block .center-content-block .accre-block > span:last-child {
+    color: var(--greyBannertext);   
+}
+.clg-banner-detail-block .center-content-block .estd-block > span:last-child > span,
+.clg-banner-detail-block .center-content-block .ranking-block > span:last-child > span,
+.clg-banner-detail-block .center-content-block .accre-block > span:last-child > span {
+    color: var(--white);   
+}
+.more-info-button {
+    display: none;
+}
+/* for tabs */
+.detail-tabs-outer {
+    background-color: var(--white);
+    box-shadow: 0px 3px 6px #00000003;
+    position: sticky;
+    z-index: 3;
+    top: 92px;
+}
+.detail-tabs-block {
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+/* for top table of content */
+.toc-top-block {
+    position: absolute;
+    width: 100%;
+    background-color: var(--white);
+    box-shadow: 0px 3px 6px var(--chipsBorder);
+    top: 49px;
+    padding: 20px;
+    box-sizing: border-box;
+    z-index: 4;
+    height: 250px;
+    display: none;
+}
+.toc-top-block h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.toc-top-block .table-content-inner {
+    padding: 0;
+    background: none;
+    height: 160px;
+    overflow: auto;
+}
+.toc-top-block .table-content-inner::-webkit-scrollbar {
+    width: 4px;
+}
+.toc-top-block .table-content-inner::-webkit-scrollbar-track {
+    background-color: var(--border);
+    border-radius: 20px;
+}
+.toc-top-block .table-content-inner::-webkit-scrollbar-thumb {
+    background-color: var(--anchor);
+    border-radius: 20px;
+}
+.toc-top-block .table-content-inner > ul {
+    gap: 15px;
+}
+.toc-top-block .table-content-inner > ul > li {
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-right: 0;
+}
+.toc-icon {
+    margin-right: 25px;
+}
+.toc-icon > span {
+    cursor: pointer;
+    background-color: var(--anchor);
+    padding: 5px;
+    width: 25px;
+    height: 23px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2px;
+}
+.toc-icon > span img {
+    width: 100%;
+    height: auto;
+}
+.icon-n, .icon-a {
+    display: none;
+}
+.active-img {
+    display: block;
+}
+.detail-tabs-block ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 45px;
+}
+.detail-tabs-block ul > li {
+    color: var(--heading);
+    cursor: pointer;
+    position: relative;    
+    padding: 15px 0;
+}
+
+.detail-tabs-block ul > li > a{  
+    padding: 15px 0;
+}
+
+.detail-tabs-block ul > li.active {
+    color: var(--anchor);
+}
+.detail-tabs-block ul > li.active:after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--anchor);
+    color: var(--anchor);
+}
+.overview-user {
+    border-bottom: 0;
+    padding-top: 24px;
+    padding-bottom: 18px;
+}
+.clg-detail h2, .clg-detail h3 {
+    font-size: 18px !important;
+    margin-bottom: 15px !important;
+}
+
+
+.yellow-box-detail {
+    border: 1px dashed var(--yellow);
+    background: transparent linear-gradient(180deg, #F8F3E4 0%, #FFFFFF 100%) 0% 0% no-repeat padding-box;
+    padding: 20px 30px;
+}
+.date-detail-block {
+    margin-bottom: 20px;
+}
+.date-detail-block:last-child {
+    margin-bottom: 0;
+}
+.date-detail-block .date-line {
+    font-size: 12px;
+    margin-bottom: 8px;
+    display: block;
+}
+.date-detail-block .detail-line {
+    color: var(--heading);
+    display: block;   
+}
+/* table content */
+.table-content-inner{
+    background: transparent linear-gradient(180deg, #EBEBF4 0%, #F8F8F8 100%) 0% 0% no-repeat padding-box;
+    padding: 30px;
+}
+.table-content-inner > ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.table-content-inner > ul > li {
+    font-size: 13px;
+    width: calc(50% - 15px);
+    padding-left: 27px;
+}
+.table-content-inner > ul > li > a {
+    color: var(--anchor);
+    position: relative;
+}
+.table-content-inner > ul > li > a:before {
+    content: '';
+    background: url(../images/blue-arrow.svg) no-repeat left top;
+    background-size: contain;
+    width: 13px;
+    height: 13px;
+    position: absolute;
+    top: 1px;
+    left: -27px;
+}
+/* highlights */
+.highlights-table .table-scollable {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    overflow-x: auto !important;
+}
+.highlights-table .table-scollable table {
+    background-color: var(--borderTemplate);
+    width: 100%;
+}
+.highlights-table .table-scollable table tr th,
+.highlights-table .table-scollable table tr td {
+    padding: 12px 20px;
+    text-align: left;
+    color: var(--heading);
+}
+.highlights-table .table-scollable table tr th {
+    font-weight: 600;
+}
+.highlights-table table thead tr {
+    background-color: var(--white);
+}
+.highlights-table table tbody tr {
+    background-color: var(--white);
+}
+.highlights-table .table-scollable table tr th:first-child,
+.highlights-table .table-scollable table tr td:first-child {
+    width: 30%;
+}
+.highlights-table .table-scollable table tbody tr:nth-child(odd) {
+    background-color: var(--lightGrey);
+}
+/* explore courses */
+.explore-courses-block {
+    padding: 0;
+}
+.explore-courses-block > ul {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 13px;
+    row-gap: 10px;
+    column-gap: 15px;
+    margin-top: 10px;
+}
+.explore-courses-block > ul > li a {
+    background: var(--white);
+    border: 1px solid var(--borderBlue);
+    padding: 12px 19px;
+    display: block;
+    border-radius: 30px;
+    color: var(--darkGrey);
+}
+.explore-courses-block > ul > li a:hover {
+    background: var(--anchor);
+    color: var(--white);
+}
+.top-colleges-detail .college-slider-wrap {
+    margin-top: 25px;
+}
+/* detail location */
+.location-block-map {
+    display: flex;
+    gap: 50px;
+}
+.location-detail-left,
+.location-detail-right {
+    width: 50%;
+}
+.location-detail-left > p {
+    margin-bottom: 22px;
+}
+.location-detail-left > p:last-child {
+    margin-bottom: 0;
+}
+.location-detail-left > p > strong {
+    font-weight: 500;
+}
+.location-detail-right iframe {
+    width: 100%;
+}
+/* footer detail page */
+.footer-detail-page {
+    border-top: 1px solid var(--footerBorder);
+    padding: 25px 0 30px;
+}
+.footer-detail-head {
+    color: var(--white);
+    font-weight: 500;
+    padding: 5px 0;
+    cursor: pointer;
+    position: relative;
+}
+.footer-detail-head:after {
+    content: '';
+    position: absolute;
+    right: 5px;
+    top: 14px;
+    border: solid var(--white);
+    border-width: 0 1px 1px 0;
+    display: inline-block;
+    padding: 3px;
+    transform: rotate(-135deg);
+    -webkit-transform: rotate(-135deg);
+    transition: 0.3s ease;
+}
+.footer-detail-head.off:after {
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    top: 9px;
+}
+footer .footer-accord-content {
+    margin-top: 15px;}
+footer .footer-accord-content ul {
+    display: inline-flex;
+    gap: 50px;
+    justify-content: space-between;
+}
+footer .footer-accord-content ul > li {
+    width: 20%;
+}
+footer .footer-accord-content ul li a {
+    color: var(--greyFooterLink);
+}
+footer .footer-accord-content ul li a:hover {
+    color: var(--white);
+}
+/* more info */
+.moreinfo-pupup-wrap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: none;
+    z-index: 6;
+}
+.moreinfo-body {
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    max-width: 300px;
+    width: 100%;
+    background: white;
+    top: 30%;
+    transform: translateY(-30%);
+}
+.moreinfo-college-name {
+    background-color: var(--sliderBorder);
+    padding: 42px 20px 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.moreinfo-college-name .mi-college-name {
+    font-size: 14px;
+    color: var(--heading);
+    font-weight: 600;
+    line-height: 21px;
+}
+.moreinfo-college-name .mi-college-logo {
+    background-color: var(--white);
+    border-radius: 5px;
+    display: inline-flex;
+    justify-content: center;
+    align-items:center;
+    width: 45px;
+    height: 45px;
+    padding: 10px;
+}
+.moreinfo-college-name .mi-college-logo img {
+    width: 33px;
+    height: auto;
+    object-fit: contain;
+}
+.mi-star-rating {
+    background-color: var(--sliderBorder);
+    padding-left: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 600;
+    width: 100%;
+    box-sizing: border-box;
+    padding-bottom: 20px;
+}
+.mi-bottom-icons {
+    padding: 20px 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    color: var(--grey);
+    font-size: 12px;
+    row-gap: 25px;
+    align-items: flex-end;
+    font-weight: 400;
+}
+.mi-bottom-icons .mi-icon-left > span > span,
+.mi-bottom-icons .mi-icon-right > span > span {
+    color: var(--heading);
+}
+.mi-bottom-icons .mi-icon-left .location-text {
+    color: var(--heading);
+}
+.mi-bottom-icons .mi-icon-left,
+.mi-bottom-icons .mi-icon-right {
+    width: 40%;
+}
+.close-mi-pupup {
+    position: absolute;
+    top: 12px;
+    right: 13px;
+    cursor: pointer;
+    line-height: 10px;
+    font-size: 25px;
+    font-weight: 400;
+}
+/* media start here */
+@media only screen and (max-width:1200px) {
+    .clg-banner-detail-block {
+        flex-wrap: wrap;
+        row-gap: 0;
+    }
+    .clg-banner-detail-block .star-loaction {
+        order: 1;
+    }
+    .clg-banner-detail-block .center-content-block {
+        order: 3;        
+        width: 100%;
+        position: relative;
+        margin: -5px 0 0 -5px;
+    }
+    .clg-banner-detail-block .right-cta-block {
+        order: 2;
+        position: relative;
+        top: 20px;
+    }
+    .top-colleges-detail .container-inner,
+    .location-block-map.container-inner {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+@media only screen and (max-width:992px) { 
+	/* explore mba courses */
+    .explore-mba-courses > ul > li {
+        width: calc(50% - 26px);
+    }
+    .college-detail-banner .college-name-block {
+        gap: 10px;
+        justify-content: space-between;
+    }
+    .college-detail-banner .college-logo-detail {
+        order: 2;
+    }    
+    .college-detail-banner h1 {
+        order: 1;
+        font-weight: 500;
+    }
+    .clg-banner-detail-block {
+        width: 100%;
+        margin: 25px 0 0;
+    }
+    .clg-banner-detail-block .right-cta-block,
+    .clg-banner-detail-block .center-content-block {
+        display: none;
+    }
+    .more-info-button {
+        display: block;
+        margin-left: 30px;
+        color: var(--yellow);
+        text-decoration: underline;
+        order: 2;
+        position: relative;
+        cursor: pointer;
+        padding-right: 18px;
+    }
+    .more-info-button:after {
+        content: 'i';
+        width: 12px;
+        height: 13px;
+        border: 1px solid var(--yellow);
+        position: absolute;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50px;
+        font-size: 10px;
+        font-weight: 500;
+        padding-left: 1px;
+        right: 0;
+        top: 1px;
+    }
+    footer .footer-accord-content ul {
+        gap: 50px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        row-gap: 15px;
+    }
+    footer .footer-accord-content ul > li {
+        width: 100%;
+    }
+}
+@media only screen and (max-width:767px) {  
+  
+	/* explore mba courses */
+    .explore-mba-courses > ul {
+        gap: 20px;
+    }
+    .explore-mba-courses > ul > li {
+        width: 100%;
+    }
+
+    .college-detail-banner {
+        padding-top: 26px;
+        padding-bottom: 33px;
+    }
+    .college-detail-banner .college-name-block {
+        align-items: flex-start;
+    }
+    .college-detail-banner h1 {
+        font-size: 20px;
+        line-height: 1.5;
+    }
+    .clg-banner-detail-block {
+        justify-content: space-between;
+    }
+    .detail-tabs-outer {
+         top: 50px;
+    }
+    .detail-tabs-block {
+        margin-bottom: 15px;
+    }
+    .detail-tabs-block ul {
+        gap: 20px;
+    }
+    .table-content-inner > ul,
+    .toc-top-block .table-content-inner > ul {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .table-content-inner > ul > li {
+        width: 100%;
+    }
+    .location-block-map {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .location-detail-left, .location-detail-right{
+        width: 100%;
+    }
+    .location-detail-left > p {
+        margin-bottom: 20px;
+    }
+}

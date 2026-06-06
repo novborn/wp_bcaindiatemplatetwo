@@ -1,0 +1,99 @@
+
+@media only screen and (min-width: 1022px){
+	.applied-filter-wrap {
+		display: none; 
+	}
+}
+
+
+@media only screen and (max-width: 650px){
+	.card-body .card-detail {
+		flex-wrap: wrap;
+		margin-top: 10px;
+	}
+}
+.filter-chips > span {
+    display: inline-flex;
+    position: relative;
+    border: 1px solid var(--chipsBorder);
+    background-color: var(--white);
+    border-radius: 4px;
+    padding: 10px 30px 10px 10px;
+    transition: all 0.3s ease;
+}
+
+.filter-chips > span:hover {
+    color: var(--anchor);
+    border-color: var(--anchor);
+    font-weight: 500;
+}
+
+.blogs .filter-chips span:nth-child(n+2) {
+ margin-left: 8px;
+}
+
+.blogs .filter-chips > span {
+    padding: 6px;
+}
+.pt-15{padding-top:15px;}
+
+
+.blogs ol, .blogs ul {
+    padding-left: 30px;
+    padding-bottom: 10px;
+}
+
+.listing-top p {
+    margin-bottom: 8px;
+    line-height: 22px;
+    text-align: justify;
+}
+
+.blogs ol li {
+    list-style: auto !important;
+    padding-left: 5px;
+}
+
+.blogs ul li {
+    list-style: disc !important;
+    padding-left: 5px;
+}
+
+
+.hide-sticky-cta {
+    visibility: visible;
+    opacity: 9;
+    transition: all 0.5s ease;
+    bottom: 0px;
+}
+
+.card-body {
+    width: calc(100% - 80px);
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-body .card-detail .card-detail-text > span:last-child {
+    color: var(--heading);
+    font-weight: 400;
+}
+
+.filter-accord-block{    height: auto;}
+
+#block-left-inner .checkbox:last-child {
+    margin-bottom: 0px;
+}
+
+#block-left-inner .filter-chips > span {
+    padding: 5px;
+ 
+}
+
+#block-left-inner .filter-chips {
+    width: 100%;
+}
+
+.filter-cards .college-card:hover .card-head a {
+    text-decoration: underline;
+    color: #000092;
+}

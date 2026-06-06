@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <g id="Group_2299" data-name="Group 2299" transform="translate(0.2 0)">
+    <path id="Icon_ionic-ios-arrow-forward" data-name="Icon ionic-ios-arrow-forward" d="M14.113,9.784,11.4,7.07a.511.511,0,0,1,0-.724.517.517,0,0,1,.727,0L15.2,9.421a.512.512,0,0,1,.015.707l-3.09,3.1A.513.513,0,1,1,11.4,12.5Z" transform="translate(-5.103 -1.836)" fill="#191741"/>
+    <g id="Ellipse_3" data-name="Ellipse 3" transform="translate(-0.2 0)" fill="none" stroke="#191741" stroke-width="1">
+      <circle cx="8" cy="8" r="8" stroke="none"/>
+      <circle cx="8" cy="8" r="7.5" fill="none"/>
+    </g>
+  </g>
+</svg>
